@@ -7,6 +7,8 @@
 
 #include <Wire.h>
 #include <LiquidCrystal_I2C.h>
+#include <HardwareConfig.h>
+#include <HardwareInit.h>
 
 LiquidCrystal_I2C display(0x27, 20, 4); // Creates I2C LCD Object With (Address=0x27, Cols=20, Rows=4)
 uint16_t number = 0;
